@@ -1,0 +1,8 @@
+{
+  "name": "display-x11-soft",
+  "kind": "display",
+  "description": "Linux X11 window using the software rasterizer and Xlib",
+  "targets": {
+    "linux": { "sources": ["x11.cpp"], "packages": ["libx11-dev"], "linkFlags": ["-lX11"] }
+  }
+}
